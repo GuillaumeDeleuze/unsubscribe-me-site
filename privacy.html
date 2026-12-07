@@ -15,12 +15,12 @@
 
 <article id="en">
 <h1>Privacy policy</h1>
-<p class="meta">Last updated: November 26, 2026 · Applies to the Subpause browser extension and Android app.</p>
+<p class="meta">Last updated: December 7, 2026 · Applies to the Subpause browser extension and Android app.</p>
 
 <p>Subpause is published by Guillaume Deleuze, an individual based in France, who is the data controller. Contact: <a href="mailto:subpause@proton.me">subpause@proton.me</a>.</p>
 
-<p>In short: without an account, your data never leaves your device. With an account, only your subscription list and
-reminder settings are synced, to keep your browser and phone in step. No ads, no analytics, no tracking, no data sold.</p>
+<p>In short: without an account, your data never leaves your device. With an account, only your subscription list, the titles you follow in
+the planner and your reminder settings are synced, to keep your browser and phone in step. No ads, no analytics, no tracking, no data sold.</p>
 
 <h2>Without an account (extension)</h2>
 <p>The extension works without an account. The Android app needs one: it exists to sync your list with the extension.</p>
@@ -28,6 +28,8 @@ reminder settings are synced, to keep your browser and phone in step. No ads, no
   <li>Your subscriptions, settings, savings and history are stored in the extension's local storage, on your computer only.</li>
   <li>The extension makes no network request, except when you click to request a missing page or report a broken link (see below).</li>
   <li>Reminders are local notifications, scheduled by your browser (and by your phone if you use the app).</li>
+  <li>The planner (the series, films and anime you follow, and when to subscribe to watch them) is computed on your
+    device, from a release calendar shipped with the extension. Searching it makes no network request.</li>
 </ul>
 
 <h2>What the extension reads on websites</h2>
@@ -35,7 +37,9 @@ reminder settings are synced, to keep your browser and phone in step. No ads, no
   <li>The extension runs only on the websites of the services in its catalog: account.microsoft.com, amazon.com, amazon.fr,
     audible.com, audible.fr, canalplus.com, chatgpt.com, crunchyroll.com, dashlane.com, deezer.com, disneyplus.com,
     hbomax.com, linkedin.com, netflix.com, one.google.com, paramountplus.com, proton.me, spotify.com, tv.apple.com,
-    xbox.com, youtube.com (and their subdomains). It cannot see any other website, and it does not read your browsing history.</li>
+    xbox.com, youtube.com (and their subdomains), and on play.google.com. It cannot see any other website, and it does not read your browsing history.</li>
+  <li>On play.google.com, it reads only your Google Play subscriptions page (app, plan, price, next payment), to let you
+    track those subscriptions as billed by Google Play. That reading stays in the tab; nothing is sent anywhere.</li>
   <li>On those sites, it checks the address of the page to recognise a signup page or a confirmation page. The text of a
     page is read only in a tab that just went through the service's signup pages, to recognise a confirmation message.
     That check happens inside your browser; neither the address nor the text is sent anywhere.</li>
@@ -57,8 +61,10 @@ which forwards it by e-mail to the developer through Brevo. These e-mails are ke
   <li><strong>Synced data</strong>: your subscriptions (service or the name and links of a service you added yourself,
     plan, price, currency, billing period, start, paid-until and end-of-access dates, status, pauses, reminder delay,
     how it was added, who bills it, resume date, end of a free trial), your account settings (where reminders go,
-    default reminder delay, country), and the list of your linked devices (a random identifier, its kind, last sync time).</li>
+    default reminder delay, country, and for the planner: the titles you follow and how you watch them), and the list of your linked devices (a random identifier, its kind, last sync time).</li>
   <li><strong>Not synced</strong>: the theme, detections and reports stay on the device.</li>
+  <li>Once signed in, the app and the extension also read the public release calendar from the server, at most once a
+    day, to keep it up to date. This request says nothing about what you follow.</li>
   <li>Your data is accessible only with your account (row-level security in the database).</li>
 </ul>
 
@@ -106,12 +112,12 @@ processing: write to <a href="mailto:subpause@proton.me">subpause@proton.me</a>.
 
 <article id="fr" lang="fr">
 <h1>Politique de confidentialité</h1>
-<p class="meta">Mise à jour : 26 novembre 2026 · S’applique à l’extension de navigateur et à l’app Android Subpause.</p>
+<p class="meta">Mise à jour : 7 décembre 2026 · S’applique à l’extension de navigateur et à l’app Android Subpause.</p>
 
 <p>Subpause est édité par Guillaume Deleuze, particulier résidant en France, responsable du traitement. Contact : <a href="mailto:subpause@proton.me">subpause@proton.me</a>.</p>
 
-<p>En bref : sans compte, vos données ne quittent jamais votre appareil. Avec un compte, seuls votre liste d’abonnements
-et vos réglages de rappel sont synchronisés, pour accorder navigateur et téléphone. Pas de publicité, pas de mesure
+<p>En bref : sans compte, vos données ne quittent jamais votre appareil. Avec un compte, seuls votre liste d’abonnements,
+les titres que vous suivez dans le programme et vos réglages de rappel sont synchronisés, pour accorder navigateur et téléphone. Pas de publicité, pas de mesure
 d’audience, pas de pistage, aucune donnée vendue.</p>
 
 <h2>Sans compte (extension)</h2>
@@ -120,6 +126,8 @@ d’audience, pas de pistage, aucune donnée vendue.</p>
   <li>Vos abonnements, réglages, économies et historique sont stockés dans le stockage local de l’extension, sur votre ordinateur uniquement.</li>
   <li>L’extension ne fait aucune requête réseau, sauf quand vous cliquez pour demander une page manquante ou signaler un lien cassé (voir plus bas).</li>
   <li>Les rappels sont des notifications locales, programmées par votre navigateur (et par votre téléphone si vous utilisez l’app).</li>
+  <li>Le programme (les séries, films et animes que vous suivez, et quand vous abonner pour les voir) est calculé sur votre
+    appareil, à partir d’un calendrier de sorties fourni avec l’extension. Y chercher un titre ne fait aucune requête réseau.</li>
 </ul>
 
 <h2>Ce que l’extension lit sur les sites</h2>
@@ -127,7 +135,9 @@ d’audience, pas de pistage, aucune donnée vendue.</p>
   <li>L’extension ne fonctionne que sur les sites des services de son catalogue : account.microsoft.com, amazon.com,
     amazon.fr, audible.com, audible.fr, canalplus.com, chatgpt.com, crunchyroll.com, dashlane.com, deezer.com,
     disneyplus.com, hbomax.com, linkedin.com, netflix.com, one.google.com, paramountplus.com, proton.me, spotify.com,
-    tv.apple.com, xbox.com, youtube.com (et leurs sous-domaines). Elle ne voit aucun autre site et ne lit pas votre historique.</li>
+    tv.apple.com, xbox.com, youtube.com (et leurs sous-domaines), ainsi que sur play.google.com. Elle ne voit aucun autre site et ne lit pas votre historique.</li>
+  <li>Sur play.google.com, elle ne lit que la page de vos abonnements Google Play (appli, offre, prix, prochain paiement),
+    pour vous permettre de suivre ces abonnements comme facturés par Google Play. Cette lecture reste dans l’onglet ; rien n’est envoyé.</li>
   <li>Sur ces sites, elle regarde l’adresse de la page pour reconnaître une page d’inscription ou de confirmation. Le texte
     d’une page n’est lu que dans un onglet qui vient de passer par les pages d’inscription du service, pour reconnaître
     un message de confirmation. Cette vérification se fait dans votre navigateur ; ni l’adresse ni le texte ne sont envoyés.</li>
@@ -150,8 +160,10 @@ pour corriger le catalogue.</p>
   <li><strong>Données synchronisées</strong> : vos abonnements (service, ou nom et liens d’un service ajouté par vous,
     formule, prix, devise, période, dates de début, de fin de période payée et de fin d’accès, statut, pauses, délai de
     rappel, mode d’ajout, qui facture, date de reprise, fin d’un essai gratuit), vos réglages de compte (où vont les
-    rappels, délai de rappel par défaut, pays) et la liste de vos appareils liés (identifiant aléatoire, type, dernière synchronisation).</li>
+    rappels, délai de rappel par défaut, pays et, pour le programme, les titres que vous suivez et votre façon de les regarder) et la liste de vos appareils liés (identifiant aléatoire, type, dernière synchronisation).</li>
   <li><strong>Non synchronisés</strong> : le thème, les détections et les signalements restent sur l’appareil.</li>
+  <li>Une fois connectées, l’app et l’extension lisent aussi le calendrier public des sorties sur le serveur, au plus une
+    fois par jour, pour le tenir à jour. Cette requête ne dit rien de ce que vous suivez.</li>
   <li>Vos données ne sont accessibles qu’avec votre compte (sécurité au niveau des lignes de la base).</li>
 </ul>
 
